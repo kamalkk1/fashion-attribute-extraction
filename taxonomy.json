@@ -1,0 +1,50 @@
+{
+  "neckline": [
+    "Sweetheart",
+    "V-neck",
+    "Crew",
+    "Halter",
+    "Square",
+    "Boat neck",
+    "Off-the-shoulder",
+    "Scoop",
+    "High neck",
+    "Collared",
+    "One-shoulder",
+    "Cowl",
+    "Plunge V"
+  ],
+  "silhouette": [
+    "A-line",
+    "Sheath",
+    "Mermaid",
+    "Ball gown",
+    "Fit-and-flare",
+    "Empire",
+    "Shift",
+    "Bodycon",
+    "Trumpet",
+    "Peplum",
+    "Column"
+  ],
+  "waistline": [
+    "Empire",
+    "Natural",
+    "Drop waist",
+    "High waist",
+    "No defined waist",
+    "Basque"
+  ],
+  "sleeves": [
+    "Sleeveless",
+    "Cap sleeves",
+    "Short sleeves",
+    "Elbow sleeves",
+    "Three-quarter sleeves",
+    "Long sleeves",
+    "Puff sleeves",
+    "Bell sleeves",
+    "Off-shoulder sleeves",
+    "One-shoulder sleeve"
+  ]
+}
